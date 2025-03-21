@@ -1,0 +1,1 @@
+For a response plataform I'm using DFIR-IRIS, I installed it in the same vm of SHuffle, but had to adjust the configuration so it could run without troubles. It is on a docker and had no major issues installing it.
