@@ -5,7 +5,7 @@ I'm creating a SOC lab for my company, I've already installed wazuh, integrated 
 
 About the SOAR I'm using: Shuffle
 
-I did the installation form the guide of the documentatio, but had some trouble while using the docker compose, so that's what I did:
+I did the installation from the documentation, but had some trouble while using the docker compose, so that's what I did:
 
 ![image](https://github.com/user-attachments/assets/6baba5c8-fecf-4221-b01f-2e6b7e0f7139)
 
